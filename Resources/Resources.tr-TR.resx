@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="typename">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Window Titles -->
+  <data name="Title_Editor" xml:space="preserve">
+    <value>Metin Düzenleyici</value>
+  </data>
+  <data name="Title_NewDocument" xml:space="preserve">
+    <value>Yeni Belge</value>
+  </data>
+  
+  <!-- Menu Items -->
+  <data name="Menu_New" xml:space="preserve">
+    <value>Yeni</value>
+  </data>
+  <data name="Menu_Open" xml:space="preserve">
+    <value>Aç</value>
+  </data>
+  <data name="Menu_Save" xml:space="preserve">
+    <value>Kaydet</value>
+  </data>
+  <data name="Menu_SaveAs" xml:space="preserve">
+    <value>Farklı Kaydet</value>
+  </data>
+  
+  <!-- Edit Menu -->
+  <data name="Edit_Cut" xml:space="preserve">
+    <value>Kes</value>
+  </data>
+  <data name="Edit_Copy" xml:space="preserve">
+    <value>Kopyala</value>
+  </data>
+  <data name="Edit_Paste" xml:space="preserve">
+    <value>Yapıştır</value>
+  </data>
+  
+  <!-- ToolTips -->
+  <data name="ToolTip_Undo" xml:space="preserve">
+    <value>Geri Al (Ctrl+Z)</value>
+  </data>
+  <data name="ToolTip_Redo" xml:space="preserve">
+    <value>Yinele (Ctrl+Y)</value>
+  </data>
+  <data name="ToolTip_Cut" xml:space="preserve">
+    <value>Kes (Ctrl+X)</value>
+  </data>
+  <data name="ToolTip_Copy" xml:space="preserve">
+    <value>Kopyala (Ctrl+C)</value>
+  </data>
+  <data name="ToolTip_Paste" xml:space="preserve">
+    <value>Yapıştır (Ctrl+V)</value>
+  </data>
+  <data name="ToolTip_FontFamily" xml:space="preserve">
+    <value>Yazı Tipi</value>
+  </data>
+  <data name="ToolTip_FontSize" xml:space="preserve">
+    <value>Yazı Boyutu</value>
+  </data>
+  <data name="ToolTip_Turkish" xml:space="preserve">
+    <value>Türkçe</value>
+  </data>
+  <data name="ToolTip_English" xml:space="preserve">
+    <value>İngilizce</value>
+  </data>
+  <data name="ToolTip_Theme" xml:space="preserve">
+    <value>Tema Değiştir</value>
+  </data>
+  
+  <!-- Buttons -->
+  <data name="Button_Find" xml:space="preserve">
+    <value>Bul</value>
+  </data>
+  <data name="Button_Replace" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  <data name="Button_AutoSave" xml:space="preserve">
+    <value>Otomatik Kaydet</value>
+  </data>
+  
+  <!-- Messages -->
+  <data name="Msg_UnsavedChanges" xml:space="preserve">
+    <value>Kaydedilmemiş değişiklikler var. Kaydetmek ister misiniz?</value>
+  </data>
+  <data name="Msg_FileSaveError" xml:space="preserve">
+    <value>Dosya kaydedilemedi: {0}</value>
+  </data>
+  <data name="Msg_FileOpenError" xml:space="preserve">
+    <value>Dosya açılamadı: {0}</value>
+  </data>
+  <data name="Msg_NotFound" xml:space="preserve">
+    <value>Metin bulunamadı.</value>
+  </data>
+  <data name="Msg_ReplaceAll" xml:space="preserve">
+    <value>{0} adet eşleşme değiştirildi.</value>
+  </data>
+  <data name="Msg_AutoSaveEnabled" xml:space="preserve">
+    <value>Otomatik kaydetme etkinleştirildi. Her {0} saniyede bir kaydedilecek.</value>
+  </data>
+  <data name="Msg_AutoSaveDisabled" xml:space="preserve">
+    <value>Otomatik kaydetme devre dışı bırakıldı.</value>
+  </data>
+  
+  <!-- Prompts -->
+  <data name="Prompt_Find" xml:space="preserve">
+    <value>Aranacak metni girin:</value>
+  </data>
+  <data name="Prompt_Replace_Old" xml:space="preserve">
+    <value>Değiştirilecek metin:</value>
+  </data>
+  <data name="Prompt_Replace_New" xml:space="preserve">
+    <value>Yeni metin:</value>
+  </data>
+  
+  <!-- Dialogs -->
+  <data name="Title_Warning" xml:space="preserve">
+    <value>Uyarı</value>
+  </data>
+  <data name="Title_Error" xml:space="preserve">
+    <value>Hata</value>
+  </data>
+  <data name="Title_Info" xml:space="preserve">
+    <value>Bilgi</value>
+  </data>
+  <data name="Title_Find" xml:space="preserve">
+    <value>Bul</value>
+  </data>
+  <data name="Title_Replace" xml:space="preserve">
+    <value>Değiştir</value>
+  </data>
+  
+  <!-- Status Bar -->
+  <data name="Status_Words" xml:space="preserve">
+    <value>Kelime:</value>
+  </data>
+  <data name="Status_Chars" xml:space="preserve">
+    <value>Karakter:</value>
+  </data>
+  <data name="Status_AutoSave" xml:space="preserve">
+    <value>Otomatik Kaydet: {0}s</value>
+  </data>
+  
+  <!-- Theme -->
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Açık Tema</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Koyu Tema</value>
+  </data>
+  
+  <!-- Find/Replace Options -->
+  <data name="Option_Regex" xml:space="preserve">
+    <value>Regex</value>
+  </data>
+  <data name="Option_CaseSensitive" xml:space="preserve">
+    <value>Büyük/Küçük Harf</value>
+  </data>
+  <data name="Option_ReplaceAll" xml:space="preserve">
+    <value>Tümünü Değiştir</value>
+  </data>
+</root>

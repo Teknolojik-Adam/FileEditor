@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="typename">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=8.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  
+  <!-- Window Titles -->
+  <data name="Title_Editor" xml:space="preserve">
+    <value>Text Editor</value>
+  </data>
+  <data name="Title_NewDocument" xml:space="preserve">
+    <value>New Document</value>
+  </data>
+  
+  <!-- Menu Items -->
+  <data name="Menu_New" xml:space="preserve">
+    <value>New</value>
+  </data>
+  <data name="Menu_Open" xml:space="preserve">
+    <value>Open</value>
+  </data>
+  <data name="Menu_Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Menu_SaveAs" xml:space="preserve">
+    <value>Save As</value>
+  </data>
+  
+  <!-- Edit Menu -->
+  <data name="Edit_Cut" xml:space="preserve">
+    <value>Cut</value>
+  </data>
+  <data name="Edit_Copy" xml:space="preserve">
+    <value>Copy</value>
+  </data>
+  <data name="Edit_Paste" xml:space="preserve">
+    <value>Paste</value>
+  </data>
+  
+  <!-- ToolTips -->
+  <data name="ToolTip_Undo" xml:space="preserve">
+    <value>Undo (Ctrl+Z)</value>
+  </data>
+  <data name="ToolTip_Redo" xml:space="preserve">
+    <value>Redo (Ctrl+Y)</value>
+  </data>
+  <data name="ToolTip_Cut" xml:space="preserve">
+    <value>Cut (Ctrl+X)</value>
+  </data>
+  <data name="ToolTip_Copy" xml:space="preserve">
+    <value>Copy (Ctrl+C)</value>
+  </data>
+  <data name="ToolTip_Paste" xml:space="preserve">
+    <value>Paste (Ctrl+V)</value>
+  </data>
+  <data name="ToolTip_FontFamily" xml:space="preserve">
+    <value>Font Family</value>
+  </data>
+  <data name="ToolTip_FontSize" xml:space="preserve">
+    <value>Font Size</value>
+  </data>
+  <data name="ToolTip_Turkish" xml:space="preserve">
+    <value>Turkish</value>
+  </data>
+  <data name="ToolTip_English" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="ToolTip_Theme" xml:space="preserve">
+    <value>Toggle Theme</value>
+  </data>
+  
+  <!-- Buttons -->
+  <data name="Button_Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Button_Replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  <data name="Button_AutoSave" xml:space="preserve">
+    <value>Auto Save</value>
+  </data>
+  
+  <!-- Messages -->
+  <data name="Msg_UnsavedChanges" xml:space="preserve">
+    <value>There are unsaved changes. Do you want to save them?</value>
+  </data>
+  <data name="Msg_FileSaveError" xml:space="preserve">
+    <value>File could not be saved: {0}</value>
+  </data>
+  <data name="Msg_FileOpenError" xml:space="preserve">
+    <value>File open error: {0}</value>
+  </data>
+  <data name="Msg_NotFound" xml:space="preserve">
+    <value>Text not found.</value>
+  </data>
+  <data name="Msg_ReplaceAll" xml:space="preserve">
+    <value>Replaced {0} occurrence(s).</value>
+  </data>
+  <data name="Msg_AutoSaveEnabled" xml:space="preserve">
+    <value>Auto-save enabled. Will save every {0} seconds.</value>
+  </data>
+  <data name="Msg_AutoSaveDisabled" xml:space="preserve">
+    <value>Auto-save disabled.</value>
+  </data>
+  
+  <!-- Prompts -->
+  <data name="Prompt_Find" xml:space="preserve">
+    <value>Enter text to find:</value>
+  </data>
+  <data name="Prompt_Replace_Old" xml:space="preserve">
+    <value>Text to replace:</value>
+  </data>
+  <data name="Prompt_Replace_New" xml:space="preserve">
+    <value>New text:</value>
+  </data>
+  
+  <!-- Dialogs -->
+  <data name="Title_Warning" xml:space="preserve">
+    <value>Warning</value>
+  </data>
+  <data name="Title_Error" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="Title_Info" xml:space="preserve">
+    <value>Info</value>
+  </data>
+  <data name="Title_Find" xml:space="preserve">
+    <value>Find</value>
+  </data>
+  <data name="Title_Replace" xml:space="preserve">
+    <value>Replace</value>
+  </data>
+  
+  <!-- Status Bar -->
+  <data name="Status_Words" xml:space="preserve">
+    <value>Words:</value>
+  </data>
+  <data name="Status_Chars" xml:space="preserve">
+    <value>Characters:</value>
+  </data>
+  <data name="Status_AutoSave" xml:space="preserve">
+    <value>Auto Save: {0}s</value>
+  </data>
+  
+  <!-- Theme -->
+  <data name="Theme_Light" xml:space="preserve">
+    <value>Light Theme</value>
+  </data>
+  <data name="Theme_Dark" xml:space="preserve">
+    <value>Dark Theme</value>
+  </data>
+  
+  <!-- Find/Replace Options -->
+  <data name="Option_Regex" xml:space="preserve">
+    <value>Regex</value>
+  </data>
+  <data name="Option_CaseSensitive" xml:space="preserve">
+    <value>Case Sensitive</value>
+  </data>
+  <data name="Option_ReplaceAll" xml:space="preserve">
+    <value>Replace All</value>
+  </data>
+</root>
